@@ -124,7 +124,8 @@ AgriBot is a smart, voice-enabled chatbot system that assists farmers by recomme
 
 ## 👩‍💻 Contributors
 
-* 👤 Sneha K – Final Year CSE Student, RV College of Engineering
-  Project Lead 
+* 👤GAYATHRI P– Final Year CSE Student, RV College of Engineering
+ 
+
 
 
